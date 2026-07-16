@@ -155,6 +155,13 @@ without stopping detection first, and option 5 stops it. Prevention briefly
 pauses the channel hopper to lock onto the rogue's channel and resumes it
 afterward, so monitoring keeps going.
 
+## Test results
+
+Full walkthrough with screenshots of both tools running end-to-end against a
+real phone hotspot (scan, twin, deauth, credential capture, and the defense
+tool detecting + kicking the rogue AP): see [`TEST_RESULTS.md`](TEST_RESULTS.md).
+Screenshots themselves are in [`screenshots/`](screenshots/).
+
 ## Known limitations
 
 - 2.4 GHz only - that's a MON card hardware limit, channels 1-13.
